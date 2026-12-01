@@ -1,31 +1,22 @@
-## Hi, I'm Sophia 👋
+# Hi, I'm Sophia! 👋
 
-I'm a senior at the University of Oregon studying Data Science with a focus in Marketing Analytics and a minor in Mathematics. I'm interested in using data to understand consumer behavior, evaluate marketing performance, and help businesses make better decisions.
+I'm a senior at the University of Oregon studying Data Science with a focus in Marketing Analytics and a minor in Mathematics. I'm interested in consumer behavior, marketing performance, and using data to drive business decisions.
 
-Technical Skills
+## Technical Skills
 
-Languages: Python, SQL
+- **Languages:** Python, SQL
+- **Data Analysis:** pandas, NumPy, SPSS
+- **Machine Learning:** scikit-learn
+- **Data Visualization:** Matplotlib, Looker Studio
+- **Tools:** BigQuery, Excel, Jupyter Notebook
 
-Data Analysis: Pandas, NumPy, SPSS
+## Featured Projects
 
-Machine Learning: Scikit-learn
+- **Financial Analytics Dashboard** — Financial reporting and performance visualization using BigQuery and Looker Studio.
+- **Customer Segmentation** — Using cluster analysis to identify consumer groups.
+- **Social Media Data Analysis** — Exploring social media patterns and trends using Python.
+- **Predictive Modeling** — Applying regression and machine learning to real-world datasets.
 
-Data Visualization: Matplotlib, Looker Studio
+## Let's Connect
 
-Other Tools: BigQuery, Excel, Jupyter Notebook
-
-Featured Projects
-
-Financial Analytics Dashboard — Financial reporting and performance visualization using BigQuery and Looker Studio.
-
-Customer Segmentation — Using cluster analysis to identify different consumer groups.
-
-Social Media Data Analysis — Analyzing social media data to identify patterns and trends.
-
-Predictive Modeling — Applying regression and machine learning techniques to real-world datasets.
-
-Connect with Me
-
-LinkedIn: [https://www.linkedin.com/in/sophia-tellez-20a7a5286/]
-
-Email: [sophtellez@gmail.com]
+[LinkedIn](https://www.linkedin.com/in/sophia-tellez-20a7a5286/) | [Email](mailto:sophtellez@gmail.com)
