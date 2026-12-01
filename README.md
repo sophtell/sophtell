@@ -1,6 +1,6 @@
 # Hi, I'm Sophia! 👋
 
-I'm a senior at the University of Oregon studying Data Science with a focus in Marketing Analytics and a minor in Mathematics. I'm interested in using data to understand consumer behavior, evaluate marketing performance, and help businesses make better decisions.
+I'm a senior at the University of Oregon studying Data Science with a focus in Marketing Analytics and a minor in Mathematics and Business Administration. I'm interested in using data to understand consumer behavior, evaluate marketing performance, and help businesses make better decisions.
 
 ## Technical Skills
 
